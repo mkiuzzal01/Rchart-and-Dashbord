@@ -9,3 +9,9 @@ const Link_items = ({route}) => {
         </div>
     );
 };
+
+Link_items.propTypes = {
+    route:PropTypes.object
+};
+
+export default Link_items;
