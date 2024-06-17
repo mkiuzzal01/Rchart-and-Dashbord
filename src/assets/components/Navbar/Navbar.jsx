@@ -14,8 +14,17 @@ const Navbar = () => {
     { id: "contact", path: "/contact", name: "Contact" },
   ];
 
-
-  return <nav className="bg-slate-600 p-4 text-white"></nav>;
+  return (
+    <nav className="bg-slate-600 p-4 lg:p-0 text-white">
+      <div className="lg:hidden" onClick={() => setOpen(!open)}>
+        {open === true ? (
+          <RxCrossCircled className="text-2xl" />
+        ) : (
+          <VscThreeBars className="text-2xl" />
+        )}
+      </div>
+    </nav>
+  );
 };
 
 export default Navbar;
