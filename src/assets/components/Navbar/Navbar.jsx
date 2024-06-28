@@ -23,6 +23,12 @@ const Navbar = () => {
           <VscThreeBars className="text-2xl" />
         )}
       </div>
+      <div className={`rounded-2xl duration-1000 bg-gray-800 absolute p-6 mx-4 lg:static lg:duration-0 lg:top-0 lg:flex lg:bg-slate-600 lg:p-4 
+      ${open? 'left-8':'-left-60'}
+      lg:justify-center lg:space-x-4`}>
+        {routes.map((route) => (
+          <Link_items key={route.id} route={route}></Link_items>
+      </div>
     </nav>
   );
 };
