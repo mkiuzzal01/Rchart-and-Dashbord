@@ -28,6 +28,7 @@ const Navbar = () => {
       lg:justify-center lg:space-x-4`}>
         {routes.map((route) => (
           <Link_items key={route.id} route={route}></Link_items>
+        ))}
       </div>
     </nav>
   );
