@@ -8,3 +8,9 @@ const Features = ({feature}) => {
         </div>
     );
 };
+
+Features.propTypes = {
+    feature:PropTypes.string
+};
+
+export default Features;
