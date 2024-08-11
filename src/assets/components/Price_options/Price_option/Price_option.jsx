@@ -11,8 +11,11 @@ const Price_option = ({option}) => {
             <span className='text-2xl'>/Mon</span>
             </h1>
             <h1 className='text-3xl'>{name}</h1>
+           <div className='flex-grow'>
+           {
+                features.map((feature,idx)=> <Features key={idx} feature={feature} ></Features>)
+            }
+           </div>
+            <button className='font-bold bg-blue-600 w-full p-3 rounded-xl hover:bg-violet-400'>By Now</button>
         </div>
     );
-};
-
-export default Price_option;
