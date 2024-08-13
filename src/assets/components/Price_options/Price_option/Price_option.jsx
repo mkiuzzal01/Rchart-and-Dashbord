@@ -19,3 +19,10 @@ const Price_option = ({option}) => {
             <button className='font-bold bg-blue-600 w-full p-3 rounded-xl hover:bg-violet-400'>By Now</button>
         </div>
     );
+};
+
+Price_option.propTypes = {
+    option:PropTypes.object 
+};
+
+export default Price_option;
