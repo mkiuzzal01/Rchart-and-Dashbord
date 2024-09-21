@@ -13,6 +13,19 @@ const Price_options = () => {
             "Access to weightlifting equipment"
           ]
         },
+        {
+          "id": 2,
+          "name": "Standard Membership",
+          "price": 50,
+          "features": [
+            "Access to gym facilities during all operating hours",
+            "Access to group classes",
+            "Access to cardio equipment",
+            "Access to weightlifting equipment",
+            "Access to swimming pool"
+          ]
+        },
+        {
     ];
   return <div></div>;
 };
