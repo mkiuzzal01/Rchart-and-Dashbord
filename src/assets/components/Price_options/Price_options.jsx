@@ -26,7 +26,22 @@ const Price_options = () => {
           ]
         },
         {
-    ];
+          "id": 3,
+          "name": "Premium Membership",
+          "price": 80,
+          "features": [
+            "Access to gym facilities during all operating hours",
+            "Access to group classes",
+            "Access to cardio equipment",
+            "Access to weightlifting equipment",
+            "Access to swimming pool",
+            "Sauna access",
+            "Personal trainer sessions",
+            "Nutritional counseling"
+          ]
+        }
+      ]
+    return (
   return <div></div>;
 };
 
