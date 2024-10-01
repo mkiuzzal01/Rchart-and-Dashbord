@@ -42,7 +42,12 @@ const Price_options = () => {
         }
       ]
     return (
-  return <div></div>;
+        <div className="grid lg:grid-cols-3">
+            {
+              membership_options.map((option) => <Price_option key={option.id} option={option}></Price_option>)
+            }
+        </div>
+    );
 };
 
 export default Price_options;
