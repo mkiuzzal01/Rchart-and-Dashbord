@@ -59,7 +59,62 @@ const Bar_chat = () => {
     },
     {
       student_id: 6,
+      name: "Emma Taylor",
+      subjects: {
+        Math: 88,
+        Science: 85,
+        English: 90,
+        History: 78,
+        Art: 82,
+      },
+    },
+    {
+      student_id: 7,
+      name: "Daniel Martinez",
+      subjects: {
+        Math: 82,
+        Science: 90,
+        English: 85,
+        History: 88,
+        Art: 78,
+      },
+    },
+    {
+      student_id: 8,
+      name: "Sophia Anderson",
+      subjects: {
+        Math: 85,
+        Science: 88,
+        English: 82,
+        History: 75,
+        Art: 90,
+      },
+    },
+    {
+      student_id: 9,
+      name: "Oliver Garcia",
+      subjects: {
+        Math: 78,
+        Science: 85,
+        English: 88,
+        History: 90,
+        Art: 82,
+      },
+    },
+    {
+      student_id: 10,
+      name: "Isabella Martinez",
+      subjects: {
+        Math: 90,
+        Science: 82,
+        English: 85,
+        History: 78,
+        Art: 85,
+      },
+    },
   ];
+
+  return (
   return <div></div>;
 };
 
