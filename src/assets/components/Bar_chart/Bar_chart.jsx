@@ -115,7 +115,19 @@ const Bar_chat = () => {
   ];
 
   return (
-  return <div></div>;
+    <div className="mt-4 text-center">
+      <h1 className="text-2xl">This is BarChat for every student each subject marks</h1>
+     <div className="flex justify-center ">
+     <BarChart width={1000} height={300} data={students}>
+        <XAxis dataKey="name" stroke="#8884d8" />
+        <YAxis  />
+        <Tooltip />
+        <CartesianGrid stroke="#ccc" strokeDasharray="5 5" />
+        <Bar dataKey="subjects.Math" fill="#8884d" barSize={80} /> 
+      </BarChart>
+     </div>
+    </div>
+  );
 };
 
 export default Bar_chat;
