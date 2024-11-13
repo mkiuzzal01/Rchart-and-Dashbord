@@ -124,8 +124,14 @@ const Bar_chat = () => {
         <Tooltip />
         <CartesianGrid stroke="#ccc" strokeDasharray="5 5" />
         <Bar dataKey="subjects.Math" fill="#8884d" barSize={80} /> 
+        <Bar dataKey="subjects.Science" fill="#8888" barSize={80} /> 
+        <Bar dataKey="subjects.English" fill="#84d8" barSize={80} /> 
+        <Bar dataKey="subjects.History" fill="#888" barSize={80} />
+        <Bar dataKey="subjects.Art" fill="#8884d8" barSize={80} />
       </BarChart>
      </div>
+     <div className="flex justify-center">
+     <ComposedChart width={1000} height={400} data={students}>
     </div>
   );
 };
