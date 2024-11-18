@@ -132,6 +132,15 @@ const Bar_chat = () => {
      </div>
      <div className="flex justify-center">
      <ComposedChart width={1000} height={400} data={students}>
+     <XAxis dataKey="name" />
+      <YAxis />
+      <Tooltip />
+      <Legend />
+      <CartesianGrid stroke='yellow' />
+      <Area type="monotone" dataKey="name" fill="#8884d8" stroke="green" />
+      <Bar dataKey="subjects.Math" barSize={50} fill="green" />
+     </ComposedChart>
+     </div>
     </div>
   );
 };
