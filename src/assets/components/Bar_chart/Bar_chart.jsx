@@ -139,6 +139,11 @@ const Bar_chat = () => {
       <CartesianGrid stroke='yellow' />
       <Area type="monotone" dataKey="name" fill="#8884d8" stroke="green" />
       <Bar dataKey="subjects.Math" barSize={50} fill="green" />
+      <Bar dataKey="subjects.Science" barSize={50} fill="purple" />
+      <Bar dataKey="subjects.English" barSize={50} fill="black" />
+      <Bar dataKey="subjects.History" barSize={50} fill="orange" />
+      <Bar dataKey="subjects.Art" barSize={50} fill="#413ea0" />
+
      </ComposedChart>
      </div>
     </div>
