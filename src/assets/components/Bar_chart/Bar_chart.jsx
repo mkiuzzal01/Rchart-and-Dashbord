@@ -144,6 +144,7 @@ const Bar_chat = () => {
       <Bar dataKey="subjects.History" barSize={50} fill="orange" />
       <Bar dataKey="subjects.Art" barSize={50} fill="#413ea0" />
 
+      <Line type="monotone" dataKey="subjects.Math" stroke="red" />
      </ComposedChart>
      </div>
     </div>
