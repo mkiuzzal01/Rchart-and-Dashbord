@@ -33,7 +33,24 @@ const Phones = () => {
     setIsLoading(false);  
 }, 2000);
   }, []);
-  return <div></div>;
+  return (
+    <div className="text-center mt-4">
+      <h1 className="text-3xl">Total Phone:{phones.length}</h1>
+     <div className="flex justify-center">
+     {
+        isLoading && <RotatingTriangles
+        visible={true}
+        height="80"
+        width="80"
+        color="#4fa94d"
+        ariaLabel="rotating-triangles-loading"
+        wrapperStyle={{}}
+        wrapperClass=""
+      />
+       }
+     </div>
+    </div>
+  );
 };
 
 export default Phones;
