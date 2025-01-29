@@ -49,6 +49,20 @@ const Phones = () => {
       />
        }
      </div>
+      <div className="flex justify-center">
+        <AreaChart
+          width={700}
+          height={400}
+          data={phones}
+          margin={{
+            top: 10,
+            right: 30,
+            left: 0,
+            bottom: 0,
+          }}
+        >
+        </AreaChart>
+      </div>
     </div>
   );
 };
