@@ -66,6 +66,12 @@ const Phones = () => {
           <YAxis />
           <Tooltip />
           <Area
+            type="monotone"
+            dataKey="price"
+            stackId="1"
+            stroke="red"
+            fill="#8884d8"
+          />
         </AreaChart>
       </div>
     </div>
