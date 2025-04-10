@@ -7,3 +7,7 @@ A React analytics dashboard template showcasing membership pricing plans and int
 - Three-tier gym membership pricing cards (`Basic`, `Standard`, `Premium`)
 - Multi-subject student score `BarChart` and `ComposedChart` via Recharts
 - Async iPhone pricing `AreaChart` fetched via Axios with loading spinner
+
+## Tech Stack
+- React 18, Vite, Tailwind CSS
+- Recharts, Axios, React Loader Spinner, React Icons
