@@ -11,3 +11,9 @@ A React analytics dashboard template showcasing membership pricing plans and int
 ## Tech Stack
 - React 18, Vite, Tailwind CSS
 - Recharts, Axios, React Loader Spinner, React Icons
+
+## Project Structure
+- `Navbar` / `Link_items` — Responsive navigation
+- `Price_options` / `Price_option` / `Features` — Pricing card layout
+- `Bar_chart` — Student marks visualization
+- `Phones` — Live API phone price AreaChart
