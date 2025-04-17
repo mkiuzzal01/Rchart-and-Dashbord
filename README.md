@@ -17,3 +17,9 @@ A React analytics dashboard template showcasing membership pricing plans and int
 - `Price_options` / `Price_option` / `Features` — Pricing card layout
 - `Bar_chart` — Student marks visualization
 - `Phones` — Live API phone price AreaChart
+
+## Run Locally
+```bash
+npm install
+npm run dev
+```
